@@ -1,0 +1,11 @@
+{
+  "version": "2.8.2",
+  "notes": "- امکان بخاطر سپردن رمز عبور در صفحهٔ ورود.\r\n- خروجی گرفتن PDF و Excel از بخش حسابداری به تفکیک بخش‌ها.\r\n",
+  "pub_date": "2026-12-28T08:19:38.331Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUN2ladVNrOUwxQmVmQjFxV0xhT1FKOW9NOGFwZzk2cUtRTStDR2FuekVud0xhRytWSnlrOWp1R2gxc0Yra0dVZXRXcXlYZlZFOVhMTE1vMldidThaSmd1cy80ZExuQ1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQ1OTc2CWZpbGU6TWV0YVdpemFyZCBHWU0gTWFuYWdlcl8yLjguMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi44LjIKbzJGTWlGamZyNTRCZVRjMWZsYjhyVVA1QTAyUU14aFVUTHVWRTFXaWVncVpKUk5BMHhXbFkvdHpzUDB5OU5KbDZKN3podEJ0U1hsWVZNdENIMWZMQnc9PQo=",
+      "url": "https://github.com/Obeid1375/metawizard-gym-releases/releases/download/v2.8.2/MetaWizard-GYM-Manager_2.8.2_x64-setup.exe"
+    }
+  }
+}
